@@ -1,0 +1,1037 @@
+[
+  {
+    "pais": "Argentina",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Lucas Ariel Martín",
+          "email": "lucas.martin@uns.edu.ar",
+          "centro": "Laboratorio de Estudios Básicos y Biotecnológicos en Algas (LEBBA). CERZOS (CONICET-UNS).",
+          "orcid": "https://orcid.org/0000-0001-6435-2505"
+        },
+        "miembros": [
+          {
+            "nombre": "Cecilia Angelines Popovich",
+            "centro": "Comisión de Investigaciones Científicas de la Provincia de Buenos Aires",
+            "orcid": "https://orcid.org/0000-0002-9322-8869"
+          },
+          {
+            "nombre": "Ana Victoria Bauchi",
+            "centro": "CONICET",
+            "orcid": "https://orcid.org/0009-0005-7384-5658"
+          },
+          {
+            "nombre": "María Cecilia Damiani",
+            "centro": "CONICET",
+            "orcid": "https://orcid.org/0009-0006-2876-1954"
+          },
+          {
+            "nombre": "Paolo Díaz Godoy",
+            "centro": "CONICET",
+            "orcid": "https://orcid.org/0009-0007-5190-4973"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Antonela Martelli",
+          "email": "martelli@cenpat-conicet.gob.ar",
+          "centro": "Centro Nacional Patagonico de Conicet (CENPAT CONICET)",
+          "orcid": "https://orcid.org/0000-0002-7017-9080"
+        },
+        "miembros": [
+          {
+            "nombre": "Tania Zualet",
+            "centro": "Universidad Nacional de la Patagonia San Juan Bosco",
+            "orcid": "https://orcid.org/0009-0009-7076-6179"
+          },
+          {
+            "nombre": "Joaquin Arezo",
+            "centro": "Universidad Tecnológica Nacional de Mar del Plata (UTN)",
+            "orcid": "https://orcid.org/0009-0005-0858-8587"
+          },
+          {
+            "nombre": "Maria Daniela Garcia",
+            "centro": "Centro Para el Estudio de los Sistemas Marinos CESIMAR CONICET",
+            "orcid": "https://orcid.org/0009-0006-0683-8244"
+          },
+          {
+            "nombre": "Maria Belen Miras Gagliardi",
+            "centro": "Centro Para el Estudio de los Sistemas Marinos CESIMAR CONICET",
+            "orcid": "https://orcid.org/0009-0004-4898-3728"
+          },
+          {
+            "nombre": "Lorena Cancelarich",
+            "centro": "Instituto Patagonico Para el Estudio de los Ecosistemas Continentales IPEEC-CONICET",
+            "orcid": "https://orcid.org/0000-0003-1867-7442"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Juan Manuel Pérez Iglesias",
+          "email": "juanmapi@gmail.com / jiglesias@email.unsl.edu.ar",
+          "centro": "Laboratorio de Química Analítica Ambiental (LAQAA) - Instituto de Química de San Luis (INQUISAL/CONICET) - Universidad Nacional de San Luis",
+          "orcid": "https://orcid.org/0000-0003-1399-4107"
+        },
+        "miembros": [
+          {
+            "nombre": "César Américo Almeida",
+            "centro": "Instituto de Química de San Luis (INQUISAL/CONICET)",
+            "orcid": "https://orcid.org/0000-0003-0498-4687"
+          },
+          {
+            "nombre": "Andrea Maribel Ray",
+            "centro": "Instituto de Ciencias Básicas - Universidad Nacional de San Juan",
+            "orcid": "https://orcid.org/0009-0007-1863-5505"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Agustín Rearte",
+          "email": "tarearte@agro.uba.ar",
+          "centro": "Facultad de Agronomía Universidad de Buenos Aires. Consejo Nacional de Investigaciones Científicas y Tecnológicas (FAUBA-CONICET)",
+          "orcid": "https://orcid.org/0000-0003-0690-7191"
+        },
+        "miembros": [
+          {
+            "nombre": "Adelina Nashiro",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0003-8719-9103"
+          },
+          {
+            "nombre": "Ailén Sac Hamelfirb",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0008-3292-5346"
+          },
+          {
+            "nombre": "Natalia Rodríguez",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0000-0002-7880-5840"
+          },
+          {
+            "nombre": "Santiago Marsili",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0006-7989-2284"
+          },
+          {
+            "nombre": "Natalia Bozzzarelli",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0007-3064-5562"
+          },
+          {
+            "nombre": "Rocio Quimey Cagnone",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0003-7276-1757"
+          },
+          {
+            "nombre": "Ezequiel Saad",
+            "centro": "FAUBA",
+            "orcid": "https://orcid.org/0009-0004-5881-1380"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Patricia Laura Marconi",
+          "email": "marconi.patricialaura@maimonides.edu",
+          "centro": "Centro de Estudios Biomédicos, Básicos, Aplicados y Desarrollo (CEBBAD-CONICET), Hidalgo 775, CABA, Argentina",
+          "orcid": "https://orcid.org/0000-0001-8862-7390"
+        },
+        "miembros": [
+          {
+            "nombre": "María Daniela Groppa",
+            "centro": "IQUIFIB- CONICET, FFyB, Universidad de Buenos Aires, Junin 954",
+            "orcid": "https://orcid.org/0000-0001-5255-7618"
+          },
+          {
+            "nombre": "Juan Gabriel Sanche Novoa",
+            "centro": "Centro de Estudios Biomédicos, Básicos, Aplicados y Desarrollo (CEBBAD-CONICET)",
+            "orcid": "https://orcid.org/0009-0007-1167-3576"
+          },
+          {
+            "nombre": "Laura Isabel de Cabo",
+            "centro": "Museo Argentino de Ciencias Naturales B. Rivadavia-CONICET",
+            "orcid": "https://orcid.org/0009-0007-1660-5951"
+          }
+        ]
+      }
+    ],
+    "empresas": [
+      {
+        "representante": {
+          "nombre": "Hernán Kucher",
+          "email": "Hernan_Kucher@aysa.com.ar",
+          "orcid": null
+        },
+        "empresa": "Aysa",
+        "miembros": [
+          {
+            "nombre": "Carolina González",
+            "orcid": null
+          },
+          {
+            "nombre": "Martin Ramírez",
+            "orcid": null
+          },
+          {
+            "nombre": "Miguel Ruger",
+            "orcid": null
+          },
+          {
+            "nombre": "Salome Limongelli",
+            "orcid": null
+          },
+          {
+            "nombre": "Anabele Rullo",
+            "orcid": null
+          },
+          {
+            "nombre": "Luis Babbo",
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pais": "Brasil",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Leonardo Rubi Rörig",
+          "email": "leororig@gmail.com / leonardo.rorig@ufsc.br",
+          "centro": "Institution: Universidade Federal de Santa Catarina (UFSC) / Botany Department",
+          "orcid": "https://orcid.org/0000-0003-2244-9223"
+        },
+        "miembros": [
+          {
+            "nombre": "Carlos Yure Barbosa de Oliveira",
+            "centro": "Universidade Federal de Santa Catarina (UFSC) / Botany Department",
+            "orcid": "https://orcid.org/0000-0001-9237-1869"
+          },
+          {
+            "nombre": "Cristiano José de Andrade",
+            "centro": "Federal University of Santa Catarina (UFSC)/ Chemical and Food Engineering Department",
+            "orcid": "https://orcid.org/0000-0003-0151-5172"
+          },
+          {
+            "nombre": "Camila Michels",
+            "centro": "Federal University of Santa Catarina (UFSC)/ Chemical and Food Engineering Department",
+            "orcid": "https://orcid.org/0000-0002-4801-9021"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Carlucio Roberto Alves",
+          "email": "carlucio.alves@uece.br",
+          "centro": "Universidade Estadual do Ceará",
+          "orcid": "https://orcid.org/0000-0001-7164-7467"
+        },
+        "miembros": [
+          {
+            "nombre": "Mona Lisa Moura de Oliveira",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0001-9301-4134"
+          },
+          {
+            "nombre": "Francisco Carlos Carneiro Soares Salomão",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0003-4743-2671"
+          },
+          {
+            "nombre": "Kelly Lima de Oliveira",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0001-7725-5421"
+          },
+          {
+            "nombre": "Fladimir Lima",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0002-3702-1003"
+          },
+          {
+            "nombre": "Daniel Silveira Serra",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0002-5172-5824"
+          },
+          {
+            "nombre": "Devany Quintela Soares",
+            "centro": "Universidade Estadual do Ceará",
+            "orcid": "https://orcid.org/0000-0002-0612-427X"
+          },
+          {
+            "nombre": "Rosana de Cassia de Souza Schneider",
+            "centro": "Universidade de Santa Cruz do Sul",
+            "orcid": "https://orcid.org/0000-0003-1400-8401"
+          },
+          {
+            "nombre": "Kelma Maria dos Santos Pires Cavalcante",
+            "centro": "Universidade Federal do Ceará",
+            "orcid": "https://orcid.org/0000-0002-3077-909X"
+          },
+          {
+            "nombre": "Francisco Roberto dos Santos Lima",
+            "centro": "Universidade Federal do Ceará",
+            "orcid": "https://orcid.org/0000-0002-0368-2559"
+          },
+          {
+            "nombre": "Danilo Cavalcante da Silva",
+            "centro": "Universidade Federal do Ceará",
+            "orcid": "https://orcid.org/0009-0008-3063-8001"
+          },
+          {
+            "nombre": "Rossi Lelis Muniz Souza",
+            "centro": "Universidade Federal do Ceará",
+            "orcid": "https://orcid.org/0000-0001-6628-7823"
+          },
+          {
+            "nombre": "Airis Maria Araujo Melo",
+            "centro": "Instituto Federal do Piauí",
+            "orcid": "https://orcid.org/0000-0002-1082-1430"
+          },
+          {
+            "nombre": "Michele Hoeltz",
+            "centro": "Empresa: Inoculla Tech - Pesquisa e Desenvolvimento Experimental em Ciências Naturais Ltda",
+            "orcid": "https://orcid.org/0000-0002-6156-2600"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Juliana Espada Lichston",
+          "email": "j.lichston@gmail.com",
+          "centro": "Universidade Federal do Rio Grande do Norte (UFRN)",
+          "orcid": "https://orcid.org/0000-0002-4042-4524"
+        },
+        "miembros": [
+          {
+            "nombre": "Dárlio Inácio Alves Teixeira",
+            "centro": "Universidade Federal do Rio Grande do Norte",
+            "orcid": "https://orcid.org/0000-0002-6504-1802"
+          },
+          {
+            "nombre": "Fabiana Rodrigues de Arruda Câmara",
+            "centro": "Universidade Federal do Rio Grande do Norte",
+            "orcid": "https://orcid.org/0000-0002-3675-2699"
+          },
+          {
+            "nombre": "Francislayne Cortez da Silva",
+            "centro": "Universidade Federal do Rio Grande do Norte",
+            "orcid": "https://orcid.org/0009-0000-8139-9970"
+          },
+          {
+            "nombre": "Raimunda Adlany Dias da Silva",
+            "centro": "Universidade Federal do Rio Grande do Norte",
+            "orcid": "https://orcid.org/0000-0002-3600-6186"
+          },
+          {
+            "nombre": "Daniel Ramos da Costa",
+            "centro": "Universidade Federal do Rio Grande do Norte",
+            "orcid": "https://orcid.org/0000-0003-0383-2227"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Maria Lúcia Calijuri",
+          "email": "calijuri@ufv.br",
+          "centro": "Universidade Federal de Viçosa",
+          "orcid": "https://orcid.org/0000-0002-0918-2475"
+        },
+        "miembros": [
+          {
+            "nombre": "Alexia Saleme Aona de Paula Pereira",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-0720-5098"
+          },
+          {
+            "nombre": "Arthur Amaral e Silva",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0001-5548-459X"
+          },
+          {
+            "nombre": "Bianca Barros Marangon",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-0254-1789"
+          },
+          {
+            "nombre": "Iara Barbosa Magalhães",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-0802-5996"
+          },
+          {
+            "nombre": "Juliana Ferreira Lorentz",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-4792-3326"
+          },
+          {
+            "nombre": "Matheus Quintão Braga",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-2769-9697"
+          },
+          {
+            "nombre": "Thiago Abrantes Silva",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-6108-8793"
+          },
+          {
+            "nombre": "Alice Azevedo Lomeu",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0002-3227-0203"
+          },
+          {
+            "nombre": "Christhians Leonel Mora Rodriguez",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0009-0009-3902-6092"
+          },
+          {
+            "nombre": "Diego Rafael Felix Olegario",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0009-0000-2280-039X"
+          },
+          {
+            "nombre": "Nayara Vilela Avelar",
+            "centro": "Universidade Federal de Viçosa",
+            "orcid": "https://orcid.org/0000-0003-2348-5744"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Gustavo Henrique Ribeiro da Silva",
+          "email": "gustavo.ribeiro@unesp.br",
+          "centro": "Universidade Estadual Paulista Júlio de Mesquita Filho (UNESP)",
+          "orcid": "https://orcid.org/0000-0002-0741-8966"
+        },
+        "miembros": [
+          {
+            "nombre": "Helenice de Oliveira Florentino",
+            "centro": "Instituto de Biociências de Botucatu – IB/UNESP:",
+            "orcid": "https://orcid.org/0000-0003-2740-8826"
+          },
+          {
+            "nombre": "Daniela Renata Cantane",
+            "centro": "Instituto de Biociências de Botucatu – IB/UNESP:",
+            "orcid": "https://orcid.org/0000-0001-5561-3929"
+          },
+          {
+            "nombre": "Felipe Teles Barbosa",
+            "centro": "Instituto de Biociências de Botucatu – IB/UNESP:",
+            "orcid": "https://orcid.org/0000-0002-9481-1183"
+          },
+          {
+            "nombre": "Katia Regina Evaristo de Jesus",
+            "centro": "Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA):",
+            "orcid": "https://orcid.org/0000-0003-1575-481X"
+          },
+          {
+            "nombre": "Adriana Cristina Cherri Nicola",
+            "centro": "Faculdade de Ciências – FC/UNESP",
+            "orcid": "https://orcid.org/0000-0003-1934-4682"
+          },
+          {
+            "nombre": "Edilaine Martins Soler",
+            "centro": "Faculdade de Ciências – FC/UNESP",
+            "orcid": "https://orcid.org/0000-0002-7615-5768"
+          },
+          {
+            "nombre": "Alexandre Dal Pai",
+            "centro": "Faculdade de Ciências Agronômicas – FCA/UNESP",
+            "orcid": "https://orcid.org/0000-0002-1283-901X"
+          },
+          {
+            "nombre": "Kassandra Sussi Mustafé Oliveira",
+            "centro": "Faculdade de Ciências Agronômicas – FCA/UNESP",
+            "orcid": "https://orcid.org/0000-0002-5311-5667"
+          },
+          {
+            "nombre": "Rodrigo Moruzzi",
+            "centro": "Faculdade de Ciências Agronômicas – FCA/UNESP",
+            "orcid": "https://orcid.org/0000-0002-1573-3747"
+          },
+          {
+            "nombre": "Sergio Augusto Rodrigues",
+            "centro": "Faculdade de Ciências Agronômicas – FCA/UNESP",
+            "orcid": "https://orcid.org/0000-0002-2091-2141"
+          },
+          {
+            "nombre": "Valeria Cristina Rodrigues Sarnighausen",
+            "centro": "Faculdade de Ciências Agronômicas – FCA/UNESP",
+            "orcid": "https://orcid.org/0000-0003-3943-0211"
+          },
+          {
+            "nombre": "Ana Paula Erbetta Sueitt",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0002-9104-5065"
+          },
+          {
+            "nombre": "Caroline Moço Erba Pompei",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0003-1334-9714"
+          },
+          {
+            "nombre": "Hugo Renan Bolzani",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0003-1769-4902"
+          },
+          {
+            "nombre": "Juliana Cristina Barreiro",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0002-3657-2620"
+          },
+          {
+            "nombre": "Lais Galileu Speranza",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0001-5305-7543"
+          },
+          {
+            "nombre": "Leonardo França da Silva",
+            "centro": "Faculdade de Engenharia de Bauru - FEB/UNESP)",
+            "orcid": "https://orcid.org/0000-0002-9710-8100"
+          },
+          {
+            "nombre": "Alvaro Jose Dos Santos Neto",
+            "centro": "Instituto de Química de São Carlos – IQSC/USP",
+            "orcid": "https://orcid.org/0009-0002-6439-3854"
+          },
+          {
+            "nombre": "Clovis Wesley Oliveira de Souza",
+            "centro": "Universidade Federal de São Carlos - UFSCAR",
+            "orcid": "https://orcid.org/0000-0003-4335-1460"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Fabiana Regina Xavier Batista",
+          "email": "frxbatista@ufu.br / frxbatista@gmail.com",
+          "centro": "Universidade Federal de Uberlândia -UFU (Federal University of Uberlandia)",
+          "orcid": "https://orcid.org/0000-0001-6314-0367"
+        },
+        "miembros": [
+          {
+            "nombre": "Juliana de Souza Ferreira",
+            "centro": "Universidade Federal de Uberlândia - UFU (Federal University of Uberlandia)",
+            "orcid": "https://orcid.org/0000-0002-5399-2475"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  },
+  {
+    "pais": "Colombia",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Lucía Atehortua",
+          "email": "latehor@gmail.com",
+          "centro": "Universidad de Antioquia (UDEA)",
+          "orcid": "https://orcid.org/0000-0001-5502-1288"
+        },
+        "miembros": [
+          {
+            "nombre": "ANDRES A. ARBELAEZ",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-2922-8055"
+          },
+          {
+            "nombre": "ANDRES D. LARA",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0009-0001-0020-2011"
+          },
+          {
+            "nombre": "LUIS FERNANDO VELASQUEZ",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0009-0007-5946-4503"
+          },
+          {
+            "nombre": "DANIELA ATEHORTUA",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-4055-3163"
+          },
+          {
+            "nombre": "NATALIA HERRERA",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-0291-2252"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Gustavo Antonio Peñuela Mesa",
+          "email": "gustavo.penuela@udea.edu.co",
+          "centro": "Universidad de Antioquía- Diagnóstico y Control de la Contaminación (GDCON)",
+          "orcid": "https://orcid.org/0000-0003-3065-0285"
+        },
+        "miembros": [
+          {
+            "nombre": "Diana Catalina Rodríguez Loaiza",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-9310-6925"
+          },
+          {
+            "nombre": "Henry Nelsón Zúñiga Benitez",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-3048-6553"
+          },
+          {
+            "nombre": "Sara Elisa Gallego Rios",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0002-5143-1869"
+          },
+          {
+            "nombre": "Yudy Andrea Londoño Cañas",
+            "centro": "UDEA",
+            "orcid": "https://orcid.org/0000-0001-8981-4067"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Juan Andrés Sandoval Herrera",
+          "email": "juan.sandoval@uamerica.edu.co",
+          "centro": "Universidad de América (UAMÉRICA)",
+          "orcid": "https://orcid.org/0000-0001-8957-1421"
+        },
+        "miembros": [
+          {
+            "nombre": "Carolina Torres Galeano",
+            "centro": "UAMERICA",
+            "orcid": "https://orcid.org/0009-0004-6567-5372"
+          },
+          {
+            "nombre": "Felipe Correa Mahecha",
+            "centro": "UAMERICA",
+            "orcid": "https://orcid.org/0000-0003-1050-8222"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  },
+  {
+    "pais": "Costa Rica",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Fabian Gilberto Villalta Romero",
+          "email": "fvillalta@itcr.ac.cr",
+          "centro": "Instituto Tecnologico de Costa Rica",
+          "orcid": "https://orcid.org/0000-0001-7484-8125"
+        },
+        "miembros": [
+          {
+            "nombre": "Margie Faith Vargas",
+            "centro": "Escuela de Administración de Empresas, Itcr",
+            "orcid": "https://orcid.org/0000-0002-8750-8100"
+          },
+          {
+            "nombre": "Francinie Murillo Vega",
+            "centro": "Escuela de Biología, Itcr",
+            "orcid": "https://orcid.org/0000-0002-2751-8390"
+          },
+          {
+            "nombre": "Karla Meneses Montero",
+            "centro": "Escuela de Biología, Itcr",
+            "orcid": "https://orcid.org/0009-0008-4062-7728"
+          },
+          {
+            "nombre": "Mauricio Chicas Romero",
+            "centro": "Escuela de Biología, Itcr",
+            "orcid": "https://orcid.org/0000-0002-5046-1740"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  },
+  {
+    "pais": "Ecuador",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Xavier Álvarez Montero",
+          "email": "xgalvarez@espe.edu.ec",
+          "centro": "Universidad de las Fuerzas Armadas-ESPE (UFA-ESPE),",
+          "orcid": "https://orcid.org/0000-0003-4381-3215"
+        },
+        "miembros": [
+          {
+            "nombre": "Ingrid Mercado Reyes",
+            "centro": "Universidad Nacional Andrés Bello (UNAB)",
+            "orcid": "https://orcid.org/0000-0001-9288-8905"
+          },
+          {
+            "nombre": "Nahir Dugarte Jiménez",
+            "centro": "UFA-ESPE",
+            "orcid": "https://orcid.org/0000-0002-1570-8154"
+          },
+          {
+            "nombre": "Sandra Naranjo Gaybor",
+            "centro": "UFA-ESPE",
+            "orcid": "https://orcid.org/0000-0002-0377-2837"
+          },
+          {
+            "nombre": "Particio Vaca Pazmiño",
+            "centro": "UFA-ESPE",
+            "orcid": "https://orcid.org/0000-0002-8980-6806"
+          },
+          {
+            "nombre": "Angélica María Saeteros Hernández",
+            "centro": "Escuela Superior Politécnica del Chimborazo (ESPOCH)",
+            "orcid": "https://orcid.org/0000-0002-0712-5047"
+          },
+          {
+            "nombre": "Leonardo Rafael Jácome Gómez",
+            "centro": "UFA-ESPE",
+            "orcid": "https://orcid.org/0000-0003-0635-8727"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  },
+  {
+    "pais": "España",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Tomas Lafarga",
+          "email": "tomas.lafarga@ual.es",
+          "centro": "U Almería",
+          "orcid": "https://orcid.org/0000-0002-1923-7214"
+        },
+        "miembros": [
+          {
+            "nombre": "Gabriel Acién",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0002-8434-0365"
+          },
+          {
+            "nombre": "José María Fernández Sevilla",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0002-0290-5810"
+          },
+          {
+            "nombre": "Silvia Villaró Cos",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0003-0576-9022"
+          },
+          {
+            "nombre": "Maria Salinas García",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0009-0001-6270-3823"
+          },
+          {
+            "nombre": "Florencia Cáceres Ferroni",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0009-0009-8131-7598"
+          },
+          {
+            "nombre": "Emanuele Viviano",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0001-8264-5205"
+          },
+          {
+            "nombre": "Ainoa Morillas España",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0002-3463-0145"
+          },
+          {
+            "nombre": "Javier Garrido Romero",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0009-0003-7068-3249"
+          },
+          {
+            "nombre": "Cintia Gomez Serrano",
+            "centro": "U Almería",
+            "orcid": "https://orcid.org/0000-0002-6993-9302"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Juana Maria Navarro Llorens",
+          "email": "jmnavarr@ucm.es",
+          "centro": "UCM",
+          "orcid": "https://orcid.org/0000-0002-8181-3147"
+        },
+        "miembros": [
+          {
+            "nombre": "Flor Govinda Guevara Acosta",
+            "centro": "UCM",
+            "orcid": "https://orcid.org/0000-0002-1096-2612"
+          },
+          {
+            "nombre": "Maria Castillo López",
+            "centro": "CNB",
+            "orcid": "https://orcid.org/0000-0001-5903-3438"
+          },
+          {
+            "nombre": "Sara Baldanta Callejo",
+            "centro": "I²SysBio",
+            "orcid": "https://orcid.org/0000-0002-4558-9774"
+          },
+          {
+            "nombre": "Andrada Rusu",
+            "centro": "UCM",
+            "orcid": "https://orcid.org/0009-0001-9773-7054"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Luisa Maria Vera Peña",
+          "email": "luvera@ull.edu.es",
+          "centro": "Universidad de la Laguna- Grupo Tyra (ULL)",
+          "orcid": "https://orcid.org/0000-0001-9589-1544"
+        },
+        "miembros": [
+          {
+            "nombre": "Ignacio Ruigómez Sempere",
+            "centro": "ULL",
+            "orcid": "https://orcid.org/0000-0002-3128-5112"
+          },
+          {
+            "nombre": "Juan Manuel Rodríguez",
+            "centro": "ULL",
+            "orcid": "https://orcid.org/0000-0003-2175-2714"
+          },
+          {
+            "nombre": "Luis Enrique Rodriguez",
+            "centro": "ULL",
+            "orcid": "https://orcid.org/0000-0002-1161-7183"
+          },
+          {
+            "nombre": "Mª del Cristo Marrero",
+            "centro": "ULL",
+            "orcid": "https://orcid.org/0009-0000-9423-1739"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Raul Muñoz Torre",
+          "email": "raul.munoz.torre@uva.es",
+          "centro": "Instituto de Procesos Sostenibles - Universidad de Valladolid (ISP - UVA)",
+          "orcid": "https://orcid.org/0000-0003-1207-6275"
+        },
+        "miembros": [
+          {
+            "nombre": "Ignacio de Godos Crespo",
+            "centro": "iSP - UVA",
+            "orcid": "https://orcid.org/0000-0002-6580-3950"
+          },
+          {
+            "nombre": "Maria del Rosario Rodero Raya",
+            "centro": null,
+            "orcid": "https://orcid.org/0000-0001-8987-959X"
+          },
+          {
+            "nombre": "Andres Felipe Torres Franco",
+            "centro": null,
+            "orcid": "https://orcid.org/0000-0002-9279-5343"
+          },
+          {
+            "nombre": "Laura Gabriela Vargas Estrada",
+            "centro": null,
+            "orcid": "https://orcid.org/0000-0002-9033-2791"
+          },
+          {
+            "nombre": "Masatoshi Kishi",
+            "centro": null,
+            "orcid": "https://orcid.org/0000-0003-0424-6705"
+          },
+          {
+            "nombre": "Cristina González Fernández",
+            "centro": null,
+            "orcid": "https://orcid.org/0000-0002-0824-9252"
+          }
+        ]
+      },
+      {
+        "lider": {
+          "nombre": "Gemma Vicente Crespo",
+          "email": null,
+          "centro": "URJC",
+          "orcid": "https://orcid.org/0000-0003-0652-0528"
+        },
+        "miembros": [
+          {
+            "nombre": "Luis Fernando Bautista Santa Cruz",
+            "centro": "URJC",
+            "orcid": "https://orcid.org/0000-0002-6311-5310"
+          },
+          {
+            "nombre": "Victoria Morales Pérez",
+            "centro": "URJC",
+            "orcid": "https://orcid.org/0000-0002-1609-2099"
+          },
+          {
+            "nombre": "Alejandro Piera Ruiz",
+            "centro": "URJC",
+            "orcid": "https://orcid.org/0000-0002-6633-501X"
+          },
+          {
+            "nombre": "Noelia García Vázquez",
+            "centro": "URJC",
+            "orcid": "https://orcid.org/0009-0007-9681-6379"
+          }
+        ]
+      }
+    ],
+    "empresas": [
+      {
+        "representante": {
+          "nombre": "Elia Tomás Pejó",
+          "email": "elia.tomas@imdea.org",
+          "orcid": "https://orcid.org/0000-0003-3554-4510"
+        },
+        "empresa": "IMDEA Energía",
+        "miembros": [
+          {
+            "nombre": "Tomás Alejandro Zubak",
+            "orcid": "https://orcid.org/0009-0008-7336-256X"
+          },
+          {
+            "nombre": "Elvira Romero Guzmán",
+            "orcid": "https://orcid.org/0000-0003-4199-9458"
+          },
+          {
+            "nombre": "John Alexander Villamil Martínez",
+            "orcid": "https://orcid.org/0000-0002-2122-9029"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pais": "Mexico",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Germán Buitrón Méndez",
+          "email": "GbuitronM@iingen.unam.mx",
+          "centro": "Universidad Nacional Autónoma de México, Instituto de Ingeniería (UNAM-IINGEN)",
+          "orcid": "https://orcid.org/0000-0003-3975-7644"
+        },
+        "miembros": [
+          {
+            "nombre": "Gloria Moreno Rodríguez",
+            "centro": "Universidad Nacional Autónoma de México, Instituto de Ingeniería (UNAM-IINGEN)",
+            "orcid": "https://orcid.org/0009-0005-0341-8853"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  },
+  {
+    "pais": "Portugal",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Luisa Gouveia",
+          "email": "luisa.gouveia@lneg.pt",
+          "centro": "LNEG, Laboratório Nacional de Energia e Geologia I.P., Unidade de Bioenergia e Biorrefinarias/GreenCoLab – Associação Oceano Verde",
+          "orcid": "https://orcid.org/0000-0003-0196-6360"
+        },
+        "miembros": [
+          {
+            "nombre": "Alice Ferreira",
+            "centro": "LNEG, Laboratório Nacional de Energia e Geologia I.P., Unidade de Bioenergia e Biorrefinarias",
+            "orcid": "https://orcid.org/0000-0002-2397-3943"
+          },
+          {
+            "nombre": "Hugo Pereira",
+            "centro": "GreenCoLab – Associação Oceano Verde",
+            "orcid": "https://orcid.org/0000-0002-1369-2099"
+          },
+          {
+            "nombre": "Lais Galileu Speranza",
+            "centro": "GreenCoLab – Associação Oceano Verde",
+            "orcid": "https://orcid.org/0000-0001-5305-7543"
+          },
+          {
+            "nombre": "Daniel Figueiredo",
+            "centro": "GreenCoLab – Associação Oceano Verde",
+            "orcid": "https://orcid.org/0000-0003-3201-5736"
+          }
+        ]
+      }
+    ],
+    "empresas": [
+      {
+        "representante": {
+          "nombre": "João Carlos Esteves Lopes Navalho",
+          "email": "jnavalho@allmicroalgae.com",
+          "orcid": null
+        },
+        "empresa": "Allmicroalgae – Natural Products S.A. (ALLMICRO)",
+        "miembros": [
+          {
+            "nombre": "Alexandre Rodrigues alexandre",
+            "orcid": "https://orcid.org/0000-0003-2525-1386"
+          },
+          {
+            "nombre": "Helena Cardoso helena",
+            "orcid": "https://orcid.org/0000-0002-3634-1128"
+          },
+          {
+            "nombre": "Ana Barros ana",
+            "orcid": "https://orcid.org/0000-0002-7394-0904"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pais": "Rep Dominicana",
+    "grupos": [
+      {
+        "lider": {
+          "nombre": "Marlen de la Caridad Alfonso Lorenzo",
+          "email": "malfonso@adm.unapec.edu.do",
+          "centro": "UNAPEC",
+          "orcid": "https://orcid.org/0000-0001-5900-1786"
+        },
+        "miembros": [
+          {
+            "nombre": "Marlen Ramil Mesa",
+            "centro": "Miembro por UNAPEC",
+            "orcid": "https://orcid.org/0000-0003-0860-6368"
+          },
+          {
+            "nombre": "Alejandro Julio Abril González",
+            "centro": "Miembro por UNAPEC",
+            "orcid": "https://orcid.org/0000-0002-4274-736X"
+          },
+          {
+            "nombre": "Alvin Rodríguez Cuevas",
+            "centro": "Miembro por UNAPEC",
+            "orcid": "https://orcid.org/0000-0001-5670-7847"
+          },
+          {
+            "nombre": "Alexander Valdez Disla",
+            "centro": "Miembro por UASD-Universidad Autónoma de Santo Domingo",
+            "orcid": "https://orcid.org/0000-0002-4075-155X"
+          },
+          {
+            "nombre": "Alfaniris W. Vargas Fernández",
+            "centro": "Miembro por UASD-Universidad Autónoma de Santo Domingo",
+            "orcid": "https://orcid.org/0000-0002-4420-5740"
+          },
+          {
+            "nombre": "Adrián Gutiérrez Cepeda",
+            "centro": "Miembro por UASD-Universidad Autónoma de Santo Domingo",
+            "orcid": "https://orcid.org/0000-0001-7813-8526"
+          }
+        ]
+      }
+    ],
+    "empresas": []
+  }
+]

@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { Gradient } from "@/components/ui/gradient";
 import { ThemeProvider } from "@/components/providers/theme-provider";
+import Navbar from "@/components/navbar";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -53,7 +54,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             speed={1}
             warp={1.6}
           />
-          <main className="w-full max-w-7xl mx-auto">{children}</main>
+          <main className="w-full max-w-7xl mx-auto">
+            <Navbar />
+            {children}
+          </main>
         </ThemeProvider>
       </body>
     </html>

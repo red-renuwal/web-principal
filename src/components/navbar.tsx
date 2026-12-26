@@ -3,7 +3,7 @@ import Link from "next/link";
 const menuItems = [
   { name: "Publicaciones", href: "#publicaciones" },
   { name: "Eventos", href: "#eventos" },
-  { name: "Integrantes", href: "#integrantes" },
+  { name: "Integrantes", href: "/integrantes" },
   { name: "Galería", href: "#galeria" },
   { name: "Contacto", href: "#contacto" },
 ];

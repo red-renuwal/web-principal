@@ -1,10 +1,8 @@
-import Navbar from "@/components/navbar";
 import Image from "next/image";
 
 export default function Home() {
   return (
     <>
-      <Navbar />
       <div className="flex items-center justify-between gap-8 mt-32 px-6">
         <h1 className="text-7xl font-bold max-w-4xl">
           Red iberoamericana para el tratamiento de efluentes con microalgas

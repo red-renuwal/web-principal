@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const menuItems = [
   { name: "Publicaciones", href: "#publicaciones" },
-  { name: "Eventos", href: "#eventos" },
+  { name: "Cursos y Eventos", href: "/cursos-eventos" },
   { name: "Integrantes", href: "/integrantes" },
   { name: "Galería", href: "#galeria" },
   { name: "Contacto", href: "#contacto" },
@@ -12,9 +12,9 @@ const Navbar = () => {
   return (
     <nav className="sticky top-0 z-50 backdrop-blur border-b">
       <div className="max-w-7xl mx-auto px-6 relative">
-        <h1 className="absolute left-6 top-1/2 -translate-y-1/2 text-2xl font-bold text-green-100">
+        <Link href={"/"} className="absolute left-6 top-1/2 -translate-y-1/2 text-2xl font-bold text-green-100">
           Renuwal
-        </h1>
+        </Link>
 
         <ul className="flex justify-center gap-6 py-4 text-sm font-medium">
           {menuItems.map((item) => (

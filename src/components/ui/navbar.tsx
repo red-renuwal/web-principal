@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 
 const menuItems = [
-  { name: "Publicaciones", href: "#publicaciones" },
+  { name: "Publicaciones", href: "/publicaciones" },
   { name: "Cursos y Eventos", href: "/cursos-eventos" },
   { name: "Integrantes", href: "/integrantes" },
   { name: "Galería", href: "#galeria" },
